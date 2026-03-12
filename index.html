@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Estratégico G30 | Premium Auto Car</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #000000; 
+            color: #ffffff;
+        }
+        .g30-orange { color: #FF6B00; }
+        .bg-g30-orange { background-color: #FF6B00; }
+        .border-g30-orange { border-color: #FF6B00; }
+        .card-dark { background-color: #111111; border: 1px solid #222222; }
+        .accent-orange:checked { background-color: #FF6B00; border-color: #FF6B00; }
+        
+        /* Barra de rolagem personalizada */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #FF6B00; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Cabeçalho com Logotipo -->
+        <header class="mb-10 flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-zinc-800 pb-8">
+            <div class="flex items-center gap-4">
+                <!-- Representação do Logo G30 -->
+                <div class="bg-g30-orange text-black w-16 h-16 flex items-center justify-center rounded-xl font-black text-2xl shadow-[0_0_20px_rgba(255,107,0,0.3)]">
+                    G30
+                </div>
+                <div>
+                    <h1 class="text-3xl font-black tracking-tighter uppercase italic">
+                        Plano de <span class="g30-orange">Aceleração</span>
+                    </h1>
+                    <p class="text-zinc-500 font-medium">Foco em Performance: Premium Auto Car</p>
+                </div>
+            </div>
+            <div class="flex flex-col items-end">
+                <div class="flex items-center gap-2 bg-zinc-900 border border-zinc-700 text-zinc-300 px-5 py-2 rounded-lg font-bold">
+                    <i class="fas fa-chart-line g30-orange"></i>
+                    <span>META: 20 VENDAS / MÊS</span>
+                </div>
+                <p class="text-[10px] text-zinc-600 mt-2 uppercase tracking-widest font-bold">Monitoramento G30IA</p>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Insights Estratégicos (Coluna Principal) -->
+            <div class="lg:col-span-2 space-y-8">
+                <section>
+                    <h2 class="text-lg font-bold text-white mb-6 flex items-center gap-3 uppercase tracking-wider">
+                        <span class="w-8 h-[2px] bg-g30-orange"></span> Insights Estratégicos
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Insight 1 -->
+                        <div class="card-dark p-6 rounded-xl hover:bg-zinc-900 transition border-l-4 border-l-orange-600 shadow-lg shadow-orange-950/5">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="bg-zinc-800 p-2 rounded-lg g30-orange">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h3 class="font-bold text-white uppercase text-xs tracking-widest">Registro 100%</h3>
+                            </div>
+                            <p class="text-sm text-zinc-400 leading-relaxed">
+                                Alimentar a planilha diariamente com leads de <strong>porta e indicação</strong>. Se não medirmos quem entra na loja, não controlamos o lucro.
+                            </p>
+                        </div>
+                        <!-- Insight 2 -->
+                        <div class="card-dark p-6 rounded-xl hover:bg-zinc-900 transition border-l-4 border-l-orange-600 shadow-lg shadow-orange-950/5">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="bg-zinc-800 p-2 rounded-lg g30-orange">
+                                    <i class="fas fa-filter"></i>
+                                </div>
+                                <h3 class="font-bold text-white uppercase text-xs tracking-widest">Filtragem por Parcela</h3>
+                            </div>
+                            <p class="text-sm text-zinc-400 leading-relaxed">
+                                Criar anúncios focados em valores (ex: "Parcelas de R$ 1.300"). Isso atrai leads qualificados financeiramente para o <strong>estoque</strong>.
+                            </p>
+                        </div>
+                        <!-- Insight 3 (Quinta Turbo com Link) -->
+                        <div class="card-dark p-6 rounded-xl hover:bg-zinc-900 transition border-l-4 border-l-orange-600 shadow-lg shadow-orange-950/5">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center gap-3">
+                                    <div class="bg-zinc-800 p-2 rounded-lg g30-orange">
+                                        <i class="fas fa-bolt"></i>
+                                    </div>
+                                    <h3 class="font-bold text-white uppercase text-xs tracking-widest">Quinta Turbo</h3>
+                                </div>
+                                <a href="https://giovanag30.github.io/blocodeliga-o/" target="_blank" class="text-[9px] bg-g30-orange text-black font-black px-2 py-1 rounded uppercase hover:bg-orange-500 transition-all flex items-center gap-1">
+                                    Dash <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                            <p class="text-sm text-zinc-400 leading-relaxed">
+                                Resgate intensivo de clientes antigos que não fecharam. Usar o <strong>Pix (sugestão de R$ 300)</strong> como incentivo para indicação.
+                            </p>
+                        </div>
+                        <!-- Insight 4 -->
+                        <div class="card-dark p-6 rounded-xl hover:bg-zinc-900 transition border-l-4 border-l-orange-600 shadow-lg shadow-orange-950/5">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="bg-zinc-800 p-2 rounded-lg g30-orange">
+                                    <i class="fas fa-video"></i>
+                                </div>
+                                <h3 class="font-bold text-white uppercase text-xs tracking-widest">Vídeo Bolinha</h3>
+                            </div>
+                            <p class="text-sm text-zinc-400 leading-relaxed">
+                                Implementar vídeo bolinha para gerar curiosidade após falha na ligação. Reafirmar visitas sem dar opção de "não" ao cliente.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Próximos Passos (Coluna Lateral) -->
+            <div>
+                <h2 class="text-lg font-bold text-white mb-6 flex items-center gap-3 uppercase tracking-wider">
+                    <span class="w-8 h-[2px] bg-g30-orange"></span> Next Steps
+                </h2>
+                <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl shadow-2xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-g30-orange opacity-5 rounded-full -mr-10 -mt-10"></div>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4 p-2 hover:bg-black/40 rounded-lg transition">
+                            <input type="checkbox" class="mt-1 w-5 h-5 rounded border-zinc-700 bg-black text-orange-600 focus:ring-orange-500 cursor-pointer">
+                            <div class="flex flex-col">
+                                <span class="text-sm font-bold text-zinc-200">Alimentar Planilha Diariamente</span>
+                                <span class="text-[10px] text-zinc-500">Registrar 100% dos leads (Porta/Indicação)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-2 hover:bg-black/40 rounded-lg transition">
+                            <input type="checkbox" class="mt-1 w-5 h-5 rounded border-zinc-700 bg-black text-orange-600 focus:ring-orange-500 cursor-pointer">
+                            <div class="flex flex-col">
+                                <span class="text-sm font-bold text-zinc-200">Print do Gerenciador</span>
+                                <span class="text-[10px] text-zinc-500">Manter a comunicação do desempenho dos anúncios</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-2 hover:bg-black/40 rounded-lg transition">
+                            <input type="checkbox" class="mt-1 w-5 h-5 rounded border-zinc-700 bg-black text-orange-600 focus:ring-orange-500 cursor-pointer">
+                            <div class="flex flex-col">
+                                <span class="text-sm font-bold text-zinc-200">Ativar Programa de Indicação</span>
+                                <span class="text-[10px] text-zinc-500">Campanha do Pix (Sugestão de R$ 300) no feed</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-2 hover:bg-black/40 rounded-lg transition">
+                            <input type="checkbox" class="mt-1 w-5 h-5 rounded border-zinc-700 bg-black text-orange-600 focus:ring-orange-500 cursor-pointer">
+                            <div class="flex flex-col">
+                                <span class="text-sm font-bold text-zinc-200">Resgate Quinta Turbo</span>
+                                <a href="https://giovanag30.github.io/blocodeliga-o/" target="_blank" class="text-[10px] g30-orange underline">Acessar Dash de Ligação</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-2 hover:bg-black/40 rounded-lg transition border border-orange-500/30 bg-orange-500/5 rounded-xl">
+                            <input type="checkbox" class="mt-1 w-5 h-5 rounded border-zinc-700 bg-black text-orange-600 focus:ring-orange-500 cursor-pointer">
+                            <div class="flex flex-col">
+                                <span class="text-sm font-bold text-white">Treinamento Método MAPA</span>
+                                <span class="text-[10px] g30-orange font-bold uppercase">Agendado: 06/03 às 10h</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full mt-8 bg-g30-orange text-black font-black py-4 rounded-lg uppercase tracking-tighter hover:bg-orange-600 transition shadow-lg shadow-orange-900/20 active:scale-95">
+                        Iniciar Operação
+                    </button>
+                    
+                    <p class="mt-4 text-[9px] text-center text-zinc-500 uppercase font-bold tracking-widest italic">
+                        "Onde o estoque não para"
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-16 text-center border-t border-zinc-900 pt-8">
+            <p class="text-zinc-600 text-[10px] font-bold uppercase tracking-[0.3em]">
+                G30IA &copy; 2026 | Estratégia Aplicada I Inteligência Automotiva
+            </p>
+        </footer>
+    </div>
+
+</body>
+</html>
